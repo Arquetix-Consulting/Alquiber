@@ -10,6 +10,7 @@ $abreviaturas = [ordered]@{
     '(?i)\btpte\b\.?' = 'TRANSPORTE'
     '(?i)\bponte\s*bora' = 'BORA'
     '(?i)(?<!santiago\W*)\btambre\b' = 'SANTIAGO TAMBRE'
+    '(?i)\brevisions\s+de\s+vehicles\b' = 'REVISIONS DE VEHICLES PREVEN CONTROL'
 }
 foreach ($k in $abreviaturas.Keys) { $estacion = [regex]::Replace($estacion, $k, $abreviaturas[$k]) }
 
@@ -108,7 +109,9 @@ $reglasExcepcion = @{
      'alguazas'   = 'ITV LA HITA, SL (MOLINA DEL SEGURA)'
      'cugat certio' = 'TUV RHEINLAND CERTIO S.L. SANT CUGAT (B22)'  
      'sionlla'    = 'SUPERVISION Y CONTROL S,.A. (SANTIAGO/A SIONLLA)'  
-     'quevedo cordoba' = 'VERIFICACIONES INDUSTRIALES DE ANDALUCIA S.A. (CORDOBA-ING. TORRES QUEVEDO)'  
+     'quevedo cordoba' = 'VERIFICACIONES INDUSTRIALES DE ANDALUCIA S.A. (CORDOBA-ING. TORRES QUEVEDO)'     
+     'pino sevilla' = 'VERIFICACIONES INDUSTRIALES DE ANDALUCIA, S.A.(SEVILLA EL PINO)'  
+     'mercamadrid'  = 'ITVERSIA GESTIÓN, S.L. (CTM MADRID)'
 }
 
 $resultado = $null
